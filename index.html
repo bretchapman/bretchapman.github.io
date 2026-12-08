@@ -8,17 +8,32 @@
 .enthusia-hero .hero-copy{grid-column:2;max-width:540px;padding-left:clamp(0px,3vw,42px)}
 .enthusia-hero .eyebrow,.enthusia-hero .lead{color:#fbf7eb}
 .enthusia-hero .button:focus-visible{outline-color:#fff}
-@media(max-width:760px){.enthusia-hero{display:block;min-height:0;padding:0 0 34px}.enthusia-hero .enthusia-landscape{position:static;display:block;height:clamp(200px,51vw,340px);object-position:left 64%;width:100%}.enthusia-hero::before{display:none}.enthusia-hero .hero-content{display:block;padding-top:29px}.enthusia-hero .hero-copy{padding-left:0}.enthusia-hero h1{margin-bottom:16px}}
 @media(forced-colors:active){.enthusia-hero,.enthusia-hero .eyebrow,.enthusia-hero .lead{color:CanvasText;background:Canvas}.enthusia-hero::before,.enthusia-hero .enthusia-landscape{display:none}}
 .enthusia-hero .hero-portrait-frame{position:absolute;right:calc(max(0px,(100% - 1420px) / 2) - min(6.2vw,90px));bottom:0;width:min(35.5vw,468px);aspect-ratio:5 / 6;overflow:hidden;margin:0}
 .enthusia-hero .hero-portrait-frame img{display:block;width:100%;height:auto}
 @media(min-width:761px){.enthusia-hero .hero-copy{transform:translateX(clamp(-110px,-8vw,-60px))}}
-@media(max-width:760px){.enthusia-hero .hero-portrait-frame{position:absolute;top:10px;right:clamp(8px,3vw,24px);bottom:auto;left:auto;width:clamp(158px,42.5vw,275px);height:calc(clamp(200px,51vw,340px) - 10px);margin:0}}
-@media(max-width:760px) and (forced-colors:active){.enthusia-hero .hero-portrait-frame{display:none}}
 @media(min-width:1050px){.enthusia-hero .hero-portrait-frame{right:calc(max(0px,(100% - 1420px) / 2) - min(6.8vw,98px));width:min(38vw,505px);aspect-ratio:20 / 23}}
 .enthusia-intro{scroll-margin-top:90px}.enthusia-statement{margin:0 0 24px;font-size:clamp(1.1rem,2vw,1.35rem);line-height:1.65}.enthusia-statement p{margin:0}
 @media(max-width:760px){.enthusia-intro{scroll-margin-top:140px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Stack the hero before the portrait can cover the copy. */
+@media(max-width:1100px){
+  .enthusia-hero{display:block;min-height:0;padding:0 0 34px}
+  .enthusia-hero .enthusia-landscape{position:static;display:block;height:clamp(200px,51vw,340px);object-position:left 64%;width:100%}
+  .enthusia-hero::before{display:none}
+  .enthusia-hero .hero-content{display:block;padding-top:29px}
+  .enthusia-hero .hero-copy{padding-left:0;transform:none}
+  .enthusia-hero h1{margin-bottom:16px}
+  .enthusia-hero .hero-portrait-frame{position:absolute;top:10px;right:clamp(8px,3vw,24px);bottom:auto;left:auto;width:clamp(158px,42.5vw,275px);height:calc(clamp(200px,51vw,340px) - 10px);margin:0}
+}
+@media(max-width:1100px) and (forced-colors:active){
+  .enthusia-hero .enthusia-landscape,.enthusia-hero .hero-portrait-frame{display:none}
+}
+@media(1100px < width < 1536px){
+  .enthusia-hero .hero-content{grid-template-columns:minmax(0,.8fr) minmax(0,1fr) min(32vw,465px)}
+  .enthusia-hero .hero-copy{transform:none;padding:0 20px 0 0}
+  .enthusia-hero .hero-portrait-frame{right:0;width:min(32vw,465px)}
+}
 </style></head><body>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="/" aria-label="Enthusia Project, Bret Chapman, home"><span class="brand-project">Enthusia Project</span><span class="brand-person">Bret Chapman</span></a><nav aria-label="Primary navigation"><a href="#about">About</a><a href="/resources.html">Books &amp; Journals</a><a href="/work-with-me.html">Conversations</a></nav></div></header>
 <main>
