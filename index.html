@@ -10,10 +10,17 @@
 .enthusia-hero .button:focus-visible{outline-color:#fff}
 @media(max-width:760px){.enthusia-hero{display:block;min-height:0;padding:0 0 34px}.enthusia-hero .enthusia-landscape{position:static;display:block;height:clamp(200px,51vw,340px);object-position:left 64%;width:100%}.enthusia-hero::before{display:none}.enthusia-hero .hero-content{display:block;padding-top:29px}.enthusia-hero .hero-copy{padding-left:0}.enthusia-hero h1{margin-bottom:16px}}
 @media(forced-colors:active){.enthusia-hero,.enthusia-hero .eyebrow,.enthusia-hero .lead{color:CanvasText;background:Canvas}.enthusia-hero::before,.enthusia-hero .enthusia-landscape{display:none}}
+/* Desktop layout follows the approved sketch; the landscape and overlay above are unchanged. */
+.enthusia-hero .hero-content{width:min(calc(100% - 40px),1320px);grid-template-columns:51.5% minmax(0,1fr) 25.5%}
+.enthusia-hero .hero-copy{max-width:none;padding-left:0;padding-right:clamp(12px,2vw,27px)}
+.enthusia-hero .hero-copy h1{font-size:clamp(1.85rem,3.25vw,3.28rem)}
+.enthusia-hero .hero-portrait-frame{position:absolute;inset:auto max(20px,calc((100% - 1320px) / 2)) 0 auto;width:min(25vw,360px);aspect-ratio:5 / 6;overflow:hidden;margin:0}
+.enthusia-hero .hero-portrait-frame img{display:block;width:100%;height:auto}
+@media(max-width:760px){.enthusia-hero{padding-bottom:0}.enthusia-hero .hero-content{width:min(calc(100% - 40px),var(--max))}.enthusia-hero .hero-copy{max-width:540px;padding-right:0}.enthusia-hero .hero-copy h1{font-size:clamp(2.25rem,4.7vw,3.8rem)}.enthusia-hero .hero-portrait-frame{position:static;width:min(64vw,270px);margin:24px auto 0}}
 </style></head><body>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="/">Bret Chapman</a><nav aria-label="Primary navigation"><a href="/resources.html">Books &amp; Journals</a><a href="/work-with-me.html">Conversations</a></nav></div></header>
 <main>
-<section class="hero enthusia-hero"><img class="enthusia-landscape" src="/assets/enthusia-wilderness-home.webp" alt="" width="1536" height="1024" fetchpriority="high"><div class="wrap hero-content"><div class="hero-copy"><p class="eyebrow">Family · Faith · Fellowship</p><h1>Make room for faith in everyday life.</h1><p class="lead">Books, journals, and conversations to help you attend to God, understand yourself, and grow in your relationships.</p><a class="button primary" href="/resources.html">Find a book or journal</a></div></div></section>
+<section class="hero enthusia-hero"><img class="enthusia-landscape" src="/assets/enthusia-wilderness-home.webp" alt="" width="1536" height="1024" fetchpriority="high"><div class="wrap hero-content"><div class="hero-copy"><p class="eyebrow">Family · Faith · Fellowship</p><h1>Make room for faith in everyday life.</h1><p class="lead">Books, journals, and conversations to help you attend to God, understand yourself, and grow in your relationships.</p><a class="button primary" href="/resources.html">Find a book or journal</a></div><figure class="hero-portrait-frame"><img src="/assets/bret-chapman-portrait.webp" alt="Bret Chapman" width="640" height="960" decoding="async"></figure></div></section>
 <section class="wrap content-section"><h2>A place to begin</h2><div class="cards">
 <article class="card"><p class="eyebrow">Book</p><h3>The Reverse Gospel</h3><p>Explore how God forms a life that grows toward love.</p><a href="/reverse-gospel.html">Read about the book</a></article>
 <article class="card"><p class="eyebrow">Free journal · Signup open</p><h3>Self-Knowing: 13 Days</h3><p>Begin noticing your thoughts and patterns through Scripture, prayer, and reflection.</p><a href="/selah-self-knowing-13-day.html">See the introduction</a></article>
