@@ -15,20 +15,15 @@
 <style>
 .enthusia-hero{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(425px,45vw,615px);display:grid;align-items:center;padding:clamp(48px,7vw,100px) 0;color:#fff;background:#26342c}
 .enthusia-hero .enthusia-landscape{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 58%;z-index:-2}
-.enthusia-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 6%,rgba(var(--forest),.16) 16%,rgba(var(--forest),.63) 30%,rgba(var(--forest),.72) 42%,rgba(var(--forest),.83) 64%,rgba(var(--forest),.94))}
+.enthusia-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 18%,rgba(var(--forest),.16) 29%,rgba(var(--forest),.63) 46%,rgba(var(--forest),.72) 54%,rgba(var(--forest),.83) 64%,rgba(var(--forest),.94))}
 .enthusia-hero .hero-content{display:grid;grid-template-columns:1.05fr 1fr}
 .enthusia-hero .hero-copy{grid-column:2;max-width:540px;padding-left:clamp(0px,3vw,42px)}
 .enthusia-hero .eyebrow,.enthusia-hero .lead{color:#fbf7eb}
 .enthusia-hero .button:focus-visible{outline-color:#fff}
 @media(forced-colors:active){.enthusia-hero,.enthusia-hero .eyebrow,.enthusia-hero .lead{color:CanvasText;background:Canvas}.enthusia-hero::before,.enthusia-hero .enthusia-landscape{display:none}}
-.enthusia-hero .hero-portrait-frame{position:absolute;right:calc(max(0px,(100% - 1420px) / 2) - min(6.2vw,90px));bottom:0;width:min(35.5vw,468px);aspect-ratio:5 / 6;overflow:hidden;margin:0}
-.enthusia-hero .hero-portrait-frame img{display:block;width:100%;height:auto}
-@media(min-width:761px){.enthusia-hero .hero-copy{transform:translateX(clamp(-110px,-8vw,-60px))}}
-@media(min-width:1050px){.enthusia-hero .hero-portrait-frame{right:calc(max(0px,(100% - 1420px) / 2) - min(6.8vw,98px));width:min(38vw,505px);aspect-ratio:20 / 23}}
 .enthusia-intro{scroll-margin-top:90px}.enthusia-statement{margin:0 0 24px;font-size:clamp(1.1rem,2vw,1.35rem);line-height:1.65}.enthusia-statement p{margin:0}
 @media(max-width:760px){.enthusia-intro{scroll-margin-top:140px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-/* Stack the hero before the portrait can cover the copy. */
 @media(max-width:1100px){
   .enthusia-hero{display:block;min-height:0;padding:0 0 34px}
   .enthusia-hero .enthusia-landscape{position:static;display:block;height:clamp(200px,51vw,340px);object-position:left 64%;width:100%}
@@ -36,20 +31,14 @@
   .enthusia-hero .hero-content{display:block;padding-top:29px}
   .enthusia-hero .hero-copy{padding-left:0;transform:none}
   .enthusia-hero h1{margin-bottom:16px}
-  .enthusia-hero .hero-portrait-frame{position:absolute;top:10px;right:clamp(8px,3vw,24px);bottom:auto;left:auto;width:clamp(158px,42.5vw,275px);height:calc(clamp(200px,51vw,340px) - 10px);margin:0}
 }
 @media(max-width:1100px) and (forced-colors:active){
-  .enthusia-hero .enthusia-landscape,.enthusia-hero .hero-portrait-frame{display:none}
-}
-@media(1100px < width < 1536px){
-  .enthusia-hero .hero-content{grid-template-columns:minmax(0,.8fr) minmax(0,1fr) min(32vw,465px)}
-  .enthusia-hero .hero-copy{transform:none;padding:0 20px 0 0}
-  .enthusia-hero .hero-portrait-frame{right:0;width:min(32vw,465px)}
+  .enthusia-hero .enthusia-landscape{display:none}
 }
 </style></head><body>
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="/" aria-label="Enthusia Project, Bret Chapman, home"><span class="brand-project">Enthusia Project</span><span class="brand-person">Bret Chapman</span></a><nav aria-label="Primary navigation"><a href="#about">About</a><a href="/resources.html">Books &amp; Journals</a><a href="/work-with-me.html">Conversations</a></nav></div></header>
 <main>
-<section class="hero enthusia-hero"><img class="enthusia-landscape" src="/assets/enthusia-wilderness-home.webp" alt="" width="1536" height="1024" fetchpriority="high"><div class="wrap hero-content"><div class="hero-copy"><p class="eyebrow">Family · Faith · Fellowship</p><h1>Make room for faith in everyday life.</h1><p class="lead">Books, journals, and conversations to help you attend to God, understand yourself, and grow in your relationships.</p><div class="actions"><a class="button primary" href="https://calendar.app.google/jccDWp1v5dTQCXQq5" target="_blank" rel="noopener noreferrer">Book a free call</a><a class="button books" href="/resources.html">Books &amp; journals</a></div><p class="call-note">Free 30-minute call by phone or Zoom</p></div><figure class="hero-portrait-frame"><img src="/assets/bret-chapman-washed-black.webp" alt="Bret Chapman" width="640" height="960" decoding="async"></figure></div></section>
+<section class="hero enthusia-hero"><img class="enthusia-landscape" src="/assets/enthusia-wilderness-home.webp" alt="" width="1536" height="1024" fetchpriority="high"><div class="wrap hero-content"><div class="hero-copy"><p class="eyebrow">Family · Faith · Fellowship</p><h1>Make room for faith in everyday life.</h1><p class="lead">Books, journals, and conversations to help you attend to God, understand yourself, and grow in your relationships.</p><div class="actions"><a class="button primary" href="https://calendar.app.google/jccDWp1v5dTQCXQq5" target="_blank" rel="noopener noreferrer">Book a free call</a><a class="button books" href="/resources.html">Books &amp; journals</a></div><p class="call-note">Free 30-minute call by phone or Zoom</p></div></div></section>
 <section id="about" class="section-alt enthusia-intro" aria-label="About Enthusia Project"><div class="wrap narrow"><blockquote class="enthusia-statement"><p><em>Enthusia</em> speaks of a <strong>life rooted in God</strong>. The name echoes an older sense of <em>enthusiasm</em>: to be divinely inspired. As we seek community, we bring our whole selves under the banner of <strong>Peace</strong>, listening to and learning alongside one another. Together, we make room for the Holy Spirit to shape how we live with God and how we love the people around us.</p></blockquote><a class="button primary" href="https://calendar.app.google/jccDWp1v5dTQCXQq5" target="_blank" rel="noopener noreferrer">Start Here</a></div></section>
 <section id="how-we-work" class="wrap content-section narrow" aria-labelledby="how-we-work-heading">
 <h2 id="how-we-work-heading">How we work together</h2>
